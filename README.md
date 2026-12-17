@@ -1,21 +1,43 @@
-# HAMLET PANCETTA
+# ![HAMLET PANCETTA](wiki/images/cover.svg)
 
-![Pancetta reviews the radio beat](wiki/images/caseboard-noir.png)
+<div align="center">
 
-Portable WiFi and Bluetooth Low Energy security-research firmware for M5Stack CoreS3 SE and Core2 v1.1.
+**Wi-Fi and Bluetooth LE research firmware for M5Stack CoreS3 SE and Core2 v1.1.**
+Pancetta keeps the records. The cat decides what counts as evidence.
+
+**[Wiki](wiki/Home.md)** · [Evidence](wiki/Evidence-Truth-and-Safety.md) · [Consent](#authorization) · [Boards](#hardware-and-support) · [RFC](#nowflock)
+
+</div>
+
+![Pancetta and the cat review the case file in a crowded radio room](wiki/images/caseboard-noir.png)
 
 HAMLET PANCETTA observes the 2.4 GHz band, collects authorized WiFi evidence, tracks defensive WiFi/BLE indicators, writes coordinate-backed field records, exports captures, and works with optional C5, GPS, and Meshtastic hardware. The [capability wiki](wiki/Home.md) explains what each subsystem does, what it transmits, and where its evidence stops being certain.
 
-Its peer layer implements the openly published [RFC-F0690-v3: NOWFLOCK Peer Coordination Protocol](rfc/NOWFLOCK_STANDARD.md). The specification text is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): anyone may read, copy, adapt, redistribute, and implement FNOW/3, including commercially. Copied or adapted specification text keeps attribution and marks changes; compatible implementations owe no protocol fee. That openness covers the RFC, not separately copyrighted firmware, and it still does not turn radio capability into authorization. Its peer roles, channel claims, sighting tiles, target frames, and opt-in wardrive snapshots can also coordinate drone-carried wardriving or distributed Flock-camera hunts; the RFC coordinates radios, not flight controls or detector logic. Just saying, folks. The packet escaped. The warranty paperwork did not.
+## Authorization
 
-The repository ships a deliberately narrow release surface:
+Use this firmware only on systems and radio environments you own or are explicitly authorized to test. Some modes transmit, create local access points, collect identifiers or coordinates, delete files, and send data to configured external services. Capabilities are not permission.
 
-- essential firmware and build source;
-- the open RFC-F0690-v3 specification and revision history;
-- the capability-only wiki and its commissioned illustrations;
-- one current merged CoreS3 SE production binary.
+A fresh install starts with automatic Hunt, Hunt transmitters, and FLOCKNOW disarmed. Enabling a saved control records operator intent; it does not supply authorization. Upgrades retain explicit stored choices, so review `TUN3 P1G` before field use.
 
-CoreS3 SE is the primary production target. Core2 v1.1 remains the compatibility target. Both use a 320×240 touch display, 16 MiB flash, 8 MiB PSRAM, and onboard 2.4 GHz WiFi/BLE. Neither board has native 5 GHz, GPS, or LoRa; those capabilities require explicitly attached hardware.
+## The case file
+
+| Board | Support | Onboard radio |
+| --- | --- | --- |
+| M5Stack CoreS3 SE | Primary production target | 2.4 GHz Wi-Fi and BLE |
+| M5Stack Core2 v1.1 | Compatibility target | 2.4 GHz Wi-Fi and BLE |
+
+Both have a 320×240 touchscreen, 16 MiB flash and 8 MiB PSRAM.
+5 GHz, GPS and LoRa require external hardware.
+
+The repository includes the firmware source, one merged CoreS3 SE production binary, the illustrated wiki and the open RFC-F0690-v3 specification with its [revision history](rfc/NOWFLOCK_CHANGELOG.md).
+
+## NOWFLOCK
+
+Pancetta's peer layer implements the openly published [RFC-F0690-v3: NOWFLOCK Peer Coordination Protocol](rfc/NOWFLOCK_STANDARD.md).
+
+The specification text is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): anyone may read, copy, adapt, redistribute, and implement FNOW/3, including commercially. Copied or adapted specification text keeps attribution and marks changes; compatible implementations owe no protocol fee. That openness covers the RFC, not separately copyrighted firmware, and it still does not turn radio capability into authorization.
+
+Its peer roles, channel claims, sighting tiles, target frames, and opt-in wardrive snapshots can also coordinate drone-carried wardriving or distributed Flock-camera hunts; the RFC coordinates radios, not flight controls or detector logic. Just saying, folks. The packet escaped. The warranty paperwork did not.
 
 ## Hardware and support
 
@@ -30,11 +52,5 @@ Already equipped? [Keep the night shift caffeinated](https://buymeacoffee.com/0c
 ## Production image
 
 The current [merged CoreS3 SE image](firmware/hamlet-pancetta-v0.1.0-cores3se.bin) and its source receipt are recorded on the [hardware and power page](wiki/Hardware-and-Power.md).
-
-## Authorization
-
-Use this firmware only on systems and radio environments you own or are explicitly authorized to test. Some modes transmit, create local access points, collect identifiers or coordinates, delete files, and send data to configured external services. Capabilities are not permission.
-
-A fresh install starts with automatic Hunt, Hunt transmitters, and FLOCKNOW disarmed. Enabling a saved control records operator intent; it does not supply authorization. Upgrades retain explicit stored choices, so review `TUN3 P1G` before field use.
 
 The city is the band. The operator still owns the warrant.
