@@ -3,13 +3,10 @@
 <div align="center">
 
 **Wi-Fi and Bluetooth LE research firmware for M5Stack CoreS3 SE and Core2 v1.1.**
-Pancetta keeps the records. The cat decides what counts as evidence.
 
-**[Wiki](wiki/Home.md)** · [Evidence](wiki/Evidence-Truth-and-Safety.md) · [Consent](#authorization) · [Boards](#hardware-and-support) · [RFC](#nowflock)
+[Wiki](wiki/Home.md) · [Evidence](wiki/Evidence-Truth-and-Safety.md) · [Consent](#authorization) · [Hardware](#hardware-and-support) · [RFC](#nowflock) · **[☕ Buy me a coffee](https://buymeacoffee.com/0ct0)**
 
 </div>
-
-![Pancetta and the cat review the case file in a crowded radio room](wiki/images/caseboard-noir.png)
 
 HAMLET PANCETTA observes the 2.4 GHz band, collects authorized WiFi evidence, tracks defensive WiFi/BLE indicators, writes coordinate-backed field records, exports captures, and works with optional C5, GPS, and Meshtastic hardware. The [capability wiki](wiki/Home.md) explains what each subsystem does, what it transmits, and where its evidence stops being certain.
 
@@ -30,6 +27,10 @@ Both have a 320×240 touchscreen, 16 MiB flash and 8 MiB PSRAM.
 5 GHz, GPS and LoRa require external hardware.
 
 The repository includes the firmware source, one merged CoreS3 SE production binary, the illustrated wiki and the open RFC-F0690-v3 specification with its [revision history](rfc/NOWFLOCK_CHANGELOG.md).
+
+![Pancetta and the cat review the case file in a crowded radio room](wiki/images/caseboard-noir.png)
+
+*Pancetta keeps the records. The cat decides what counts as evidence.*
 
 ## NOWFLOCK
 
